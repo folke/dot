@@ -27,6 +27,7 @@
 	unstage = reset HEAD --
 	amend = commit --amend --no-edit
 	fixup = commit --fixup
+	ds = !git diff --stat \"$@\" -- . \":!*.test.ts\" \":!*.md\" \":!**/demo/**\"
 
 [core]
 	pager = delta

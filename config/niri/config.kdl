@@ -181,6 +181,15 @@ window-rule {
     default-window-height { proportion 0.3; }
 }
 
+window-rule {
+    match app-id="zen" title="^Little Zen$"
+    match app-id="zen" title="^Settings$"
+    open-floating true
+    open-focused false
+    default-column-width { proportion 0.6; }
+    default-window-height { proportion 0.8; }
+}
+
 // Dialogs window rule
 window-rule {
     match app-id="confirm"

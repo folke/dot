@@ -58,15 +58,30 @@ return {
         win = {
           input = {
             keys = {
-              ["<c-l>"] = { "toggle_lua", mode = { "n", "i" } },
+              ["<c-p>"] = { "toggle_preset", mode = { "n", "i" } },
             },
           },
         },
         actions = {
-          toggle_lua = function(p)
-            local opts = p.opts --[[@as snacks.picker.grep.Config]]
-            opts.ft = not opts.ft and "lua" or nil
-            opts.dirs = opts.ft == "lua" and { "lua" } or nil
+          toggle_preset = function(p)
+            local opts = p.opts --[[@as snacks.picker.grep.Config|snacks.picker.files.Config]]
+            local presets = {
+              lua = { dirs = { "lua" }, ft = "lua" },
+              ["package.json"] = { ft = "ts", exclude = { "test" } },
+            }
+            if opts.ft then
+              opts.ft = nil
+              opts.dirs = nil
+              opts.exclude = nil
+            else
+              for check, preset in pairs(presets) do
+                if vim.uv.fs_stat(check) then
+                  for k, v in pairs(preset) do
+                    opts[k] = v
+                  end
+                end
+              end
+            end
             p:refresh()
           end,
         },

@@ -20,6 +20,7 @@ amdgpu_top
 android-tools
 ansible
 ansible-lint
+antigravity-cli
 aria2
 asciidoctor
 asciinema
@@ -78,6 +79,7 @@ ccache
 chafa
 chatgpt-desktop-bin
 chwd
+claude-desktop
 cliamp-bin
 cliphist
 cpupower
@@ -417,6 +419,7 @@ tcpdump
 tecla
 tectonic
 terminus-font
+termsvg-bin
 tesseract-data-eng
 tesseract-data-nld
 texinfo
@@ -463,6 +466,7 @@ winboat-bin
 wine-gecko
 wine-mono
 wine-staging
+wireguard-tools
 wireless-regdb
 wireplumber
 wl-clip-persist

@@ -4,7 +4,7 @@
     "dankBatteryAlerts": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankBatteryAlerts",
-      "commit": "829922a8f11949b1c13ae8bd14d7176f9165b6f5"
+      "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
     },
     "easyEffects": {
       "repo": "https://github.com/jonkristian/dms-easyeffects",

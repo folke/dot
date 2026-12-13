@@ -1,6 +1,6 @@
 [gotify]
 # gotify server websocket URL, use wss:// prefix for TLS, or ws:// for unencrypted
-url = "ws://10.0.0.16"
+url = "wss://gotify.folke.io"
 
 # secret gotify token
 # if you want to get the token from a password manager, or other external command,

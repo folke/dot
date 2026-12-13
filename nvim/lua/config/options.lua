@@ -45,6 +45,7 @@ vim.filetype.add({
   extension = {
     overlay = "dts",
     keymap = "dts",
+    caddy = "caddy",
   },
   filename = {
     Caddyfile = "caddy",
