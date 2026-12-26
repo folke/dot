@@ -43,6 +43,9 @@ return {
 
   { "nvim-mini/mini.test", cond = vim.fn.isdirectory("tests") == 1 },
 
+  { "LuaCATS/busted", lazy = true },
+  { "LuaCATS/luassert", lazy = true },
+
   {
     "folke/lazydev.nvim",
     opts = function(_, opts)
@@ -51,8 +54,8 @@ return {
       opts.runtime = v and v.prerelease and "~/projects/neovim/runtime" or nil
       vim.list_extend(opts.library, {
         -- { path = "wezterm-types", mods = { "wezterm" } },
-        { path = "${3rd}/luassert/library", words = { "assert" } },
-        { path = "${3rd}/busted/library", words = { "describe" } },
+        { path = "luassert/library", words = { "assert" } },
+        { path = "busted/library", words = { "describe" } },
       })
     end,
   },
